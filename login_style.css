@@ -1,0 +1,112 @@
+body   {
+    display: flex;
+    background-color: #000000;
+    font-family: Arial, sans-serif; 
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url(./img/img.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+.usuario-icone {
+    display: flex;
+    vertical-align: middle;
+    border-radius: 50%;
+    margin-left: 10px;
+    width: 30px;
+    justify-content: align-items;
+    height: 30px;
+}
+
+.lock-icone {
+    display: flex;
+    vertical-align: middle;
+    border-radius: 50%;
+    margin-left: 10px;
+    width: 30px;
+    justify-content: center;
+    height: 30px;
+}
+
+.input-box1 {
+    display: flex;
+    position: relative;
+    margin-bottom: 15px;
+    justify-content: right;
+    align-items: center;
+}
+
+h1 {
+    color: #ffffff;
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.lembrasenha {
+    color: #ffffff;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.container {
+    display: flex;
+    position: center;
+    background-color: transparent;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    width: 420px;
+justify-content: center;
+    align-items: left;
+    flex-direction: column;
+    border: 2px solid rgba(255, 255, 255, .2);
+    color: #ffffff;
+}
+
+.lembrasenha a {
+    color: #e57cff;
+    text-decoration: none;
+}
+
+.register a {
+    color: #e57cff;
+    text-decoration: none;
+}
+
+.input-box1 input {
+    display: flex;
+    position: center;
+    width: 95%;
+    padding: 10px 30px 10px 10px;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 30px;
+    background-color: transparent;
+    color: #ffffff;
+    font-size: 16px;
+    text-decoration-color: aliceblue;
+    text-align: left;
+    justify-content: center;
+    outline: none;
+    margin-bottom: 20px;
+
+}
+
+.input-box input {
+    display: flex;
+    position: center;
+    width: 80%;
+    padding: 10px 30px 10px 10px;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 50px;
+    background-color: transparent;
+    color: #ffffff;
+    font-size: 16px;
+    text-decoration-color: aliceblue;
+    text-align: left;
+    justify-content: center;
+    outline: none;
+    margin-bottom: 20px;
+}
+
